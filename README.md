@@ -18,3 +18,8 @@ Being a good team member means communicating clearly, being dependable, and supp
 ## CS 340: Client/Server Development
 
 [Grazioso Salvare rescue dashboard, Project Two documentation, and journal reflection](CS340/README.md)
+
+
+## CS 300: Data Structures and Algorithms
+
+[ABCU course planner, runtime and memory analysis, and journal reflection](CS300/README.md)
