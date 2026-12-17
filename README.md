@@ -13,3 +13,8 @@ I approach developing programs by breaking larger goals into smaller tasks and i
 
 ### What does it mean to be a good team member in software development?
 Being a good team member means communicating clearly, being dependable, and supporting the shared goals of the team. It also means being open to feedback and working collaboratively with different roles to help the team succeed.
+
+
+## CS 340: Client/Server Development
+
+[Grazioso Salvare rescue dashboard, Project Two documentation, and journal reflection](CS340/README.md)
